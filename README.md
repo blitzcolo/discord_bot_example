@@ -1,3 +1,5 @@
+
+
 # discord_bot_example
 
 Built with [Discord.js v14.9.0](https://discord.js.org/#/docs/discord.js/main/general/welcome)
@@ -31,7 +33,7 @@ cd discord_bot_example
 ```
 
 ```shell
-npm install discord.js@v14.9.0
+npm install
 ```
 
 Then, use the following command to deploy your commands.
